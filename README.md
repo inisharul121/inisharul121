@@ -2,10 +2,10 @@
 
 <img src="./assets/header.svg" width="100%" alt="hello there, I'm Nisharul Islam Nahid. I build backends: APIs, databases and the quiet stuff that keeps apps alive at 3 AM. Backend developer at Tecognize Solutions, Dhaka, Bangladesh." />
 
-<a href="https://nisharulislam.xyz/"><img src="./assets/btn-website.svg" height="60" alt="my website" /></a>
-<a href="mailto:nisharul1640@diit.info"><img src="./assets/btn-email.svg" height="60" alt="email me" /></a>
-<a href="https://www.linkedin.com/in/inisharul121/"><img src="./assets/btn-linkedin.svg" height="60" alt="linkedin" /></a>
-<a href="https://twitter.com/inisharul121"><img src="./assets/btn-x.svg" height="60" alt="twitter / x" /></a>
+<a href="https://nisharulislam.xyz/"><img src="./assets/btn-website.svg" height="64" alt="my website" /></a>
+<a href="mailto:nisharul1640@diit.info"><img src="./assets/btn-email.svg" height="64" alt="email me" /></a>
+<a href="https://www.linkedin.com/in/inisharul121/"><img src="./assets/btn-linkedin.svg" height="64" alt="linkedin" /></a>
+<a href="https://twitter.com/inisharul121"><img src="./assets/btn-x.svg" height="64" alt="twitter / x" /></a>
 
 <br/><br/>
 
@@ -33,8 +33,7 @@
   <img alt="contribution snake eating my commit graph" src="https://raw.githubusercontent.com/inisharul121/inisharul121/output/github-snake.svg" width="100%" />
 </picture>
 
-
-<br/>
+<br/><br/>
 
 <img src="./assets/footer.svg" width="100%" alt="thanks for stopping by! Nahid" />
 

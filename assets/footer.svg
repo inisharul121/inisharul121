@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C0A1D"/>
+      <stop offset="1" stop-color="#06060C"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="600" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+      <stop stop-color="#00E5FF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#FF4FD8" stop-opacity="0"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0;1200 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="txt" x1="300" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5FF"/>
+      <stop offset=".5" stop-color="#7C5CFF"/>
+      <stop offset="1" stop-color="#FF4FD8"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="180" rx="24"/></clipPath>
+  </defs>
+  <style>
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+    .sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+    .w{animation:w 6s ease-in-out infinite}
+    .w2{animation-delay:2s}.w3{animation-delay:4s}
+    @keyframes w{0%,100%{opacity:.4}15%,35%{opacity:1}}
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="180" fill="url(#bg)"/>
+    <rect x="100" y="0" width="1000" height="2" fill="url(#line)"/>
+
+    <text x="600" y="98" class="sans" font-size="36" font-weight="800" text-anchor="middle" letter-spacing="-.5">
+      <tspan class="w" fill="url(#txt)">build quietly.</tspan>
+      <tspan class="w w2" fill="url(#txt)"> ship boldly.</tspan>
+      <tspan class="w w3" fill="url(#txt)"> learn forever.</tspan>
+    </text>
+
+    <text x="600" y="140" class="mono" font-size="13" fill="#6F6B90" text-anchor="middle" letter-spacing="1.5">exit 0 · thanks for visiting · see you in the commits</text>
+    <rect x=".5" y=".5" width="1199" height="179" rx="23.5" stroke="#FFFFFF" stroke-opacity=".08"/>
+  </g>
+</svg>

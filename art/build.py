@@ -488,6 +488,17 @@ def button(name, label, color, w):
     c.save(f"btn-{name}.svg")
 
 
+def snake_label():
+    c = Canvas(1000, 130, seed=79)
+    c.tape(500, 12, 110, 28, -2)
+    c.text("my commit trail", 60, 70, 50, HAND_B, INK)
+    x = 60 + HAND_B.width("my commit trail", 50) + 18
+    c.text("(a hungry snake eats my green squares)", x, 72, 30, HAND, PENCIL, rotate=-3)
+    c.squiggle(60, 60 + HAND_B.width("my commit trail", 50), 86, RED, 2.2)
+    c.arrow([(862, 50), (895, 70), (906, 104)], RED, 2.2, 12)
+    c.save("snake-label.svg")
+
+
 def footer():
     c = Canvas(1000, 270, seed=67)
     c.text("thanks for stopping by!", 500, 90, 50, HAND_B, INK, anchor="middle")
@@ -509,6 +520,7 @@ def main():
     process()
     stack()
     projects()
+    snake_label()
     button("website", "my website", BLUE, 200)
     button("email", "email me", RED, 180)
     button("linkedin", "linkedin", INK, 170)

@@ -23,6 +23,17 @@
 
 <img src="./assets/projects.svg" width="100%" alt="Projects: auth system (Django, DRF, JWT) and e-commerce API (Python, PostgreSQL, Redis)." />
 
+<br/><br/>
+
+<img src="./assets/snake-label.svg" width="100%" alt="my commit trail (a hungry snake eats my green squares)" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/inisharul121/inisharul121/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/inisharul121/inisharul121/output/github-snake.svg" />
+  <img alt="contribution snake eating my commit graph" src="https://raw.githubusercontent.com/inisharul121/inisharul121/output/github-snake.svg" width="100%" />
+</picture>
+
+
 <br/>
 
 <img src="./assets/footer.svg" width="100%" alt="thanks for stopping by! Nahid" />

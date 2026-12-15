@@ -4,6 +4,7 @@
 
 <br/>
 
+<a href="https://nisharulislam.xyz/"><img src="https://img.shields.io/badge/nisharulislam.xyz-0C0A1D?style=flat-square&logo=googlechrome&logoColor=3DFFA2" alt="Website" /></a>
 <a href="mailto:nisharul1640@diit.info"><img src="https://img.shields.io/badge/email-0C0A1D?style=flat-square&logo=gmail&logoColor=7C5CFF" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/inisharul121/"><img src="https://img.shields.io/badge/linkedin-0C0A1D?style=flat-square&logo=linkedin&logoColor=00E5FF" alt="LinkedIn" /></a>
 <a href="https://twitter.com/inisharul121"><img src="https://img.shields.io/badge/x.com-0C0A1D?style=flat-square&logo=x&logoColor=FF4FD8" alt="X" /></a>
@@ -15,6 +16,7 @@
 
 > **I build the parts of software that nobody sees and everybody depends on:** APIs, data models, and systems that keep working at 3 AM.
 > I'm a backend developer at **Tecognize Solutions Ltd.** I work in Python and care about clean architecture.
+> &nbsp;→ **[nisharulislam.xyz](https://nisharulislam.xyz/)**
 
 <br/>
 
